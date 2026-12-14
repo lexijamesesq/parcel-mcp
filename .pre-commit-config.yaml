@@ -90,5 +90,5 @@ repos:
     hooks:
       - id: prettier
         types_or: [html]
-        additional_dependencies: ["prettier@3.10.2"]
+        additional_dependencies: ["prettier@3.10.3"]
         stages: [pre-commit]
